@@ -1,0 +1,20 @@
+FairberryBluetooth — BBQ10 BLE keyboard ZMK configuration
+Copyright (c) 2026 sookigom-co — MIT License
+
+Third-party material in this firmware:
+
+- ZMK Firmware (https://github.com/zmkfirmware/zmk) — MIT.
+  The shield definition targets ZMK's xiao_ble//zmk board and follows the
+  structure of ZMK's in-tree shields.
+
+- ZitaoTech BBQ10 Keyboard Pro (https://github.com/ZitaoTech) — MIT.
+  Reference for the Q10 keyboard matrix wiring.
+
+FairberryBluetooth is an independent project inspired by Fairberry
+(https://github.com/Dakkaron/Fairberry, licensed CC BY-NC-SA 4.0). It is not
+affiliated with or endorsed by the Fairberry author.
+No Fairberry code, circuit or documentation was copied into this repository. The only material
+taken from Fairberry is factual specification about third-party hardware — the
+Q10 keyboard module's electrical matrix position to key mapping, and a
+description of its firmware's user-facing behaviour. Those facts were
+reimplemented using stock ZMK behaviours.
