@@ -87,6 +87,8 @@
 | **ROW6** | `&kp SPACE` | `&bt BT_PRV` | `&bt BT_NXT` | `&kp C_MUTE` | `&kp C_VOL_UP` |
 | **ROW7** | `&sk LCTRL` | `&sk LSHFT` | `&bl BL_TOG` | `&bl BL_INC` | `&bl BL_DEC` |
 
+백라이트는 부팅 시 꺼져 있습니다. NAV 레이어의 `F` 로 켜고 끄며, `J` 로 밝게, `K` 로 어둡게 합니다. 마지막 조작 후 5초가 지나면 상태가 저장되어 다음 부팅에도 유지됩니다. 5초 안에 전원을 끄면 저장되지 않습니다.
+
 
 ### BT — 블루투스
 
