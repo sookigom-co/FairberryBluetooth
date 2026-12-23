@@ -1,0 +1,11 @@
+(version 1)
+
+(rule "SW1 beside U1: courtyard overlap allowed"
+	(constraint courtyard_clearance)
+	(condition "A.Reference == 'SW1' && B.Reference == 'U1'")
+	(severity ignore))
+
+(rule "U1 beside SW1: courtyard overlap allowed"
+	(constraint courtyard_clearance)
+	(condition "A.Reference == 'U1' && B.Reference == 'SW1'")
+	(severity ignore))
